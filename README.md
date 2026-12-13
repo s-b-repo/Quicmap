@@ -48,3 +48,13 @@ Requires Python 3.11+ (uses `asyncio.timeout`).
 - Pair with a UDP port scan: QUIC rides over UDP, and many filtered ports look "closed" here even when they are silently dropped.
 - Idle/handshake timeouts are noisy on the open internet; bump `-t` for high-latency targets.
 
+---
+
+<details>
+<summary><sub>Support this project</sub></summary>
+<p align="center"><br/>
+If this tool saved you time, consider tossing $1 in Monero:<br/><br/>
+<code>478Lb78LDscQ8ukEDTZqXgEtjoBX1jMuVGvgfy2RagxZZk89YuyVYsganfLUKnwggz8YiBxhG25yWWiHUppG9uarSiseseY</code><br/><br/>
+<sub>XMR — private, untraceable, appreciated.</sub>
+</p>
+</details>

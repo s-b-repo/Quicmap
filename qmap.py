@@ -1,6 +1,7 @@
 import argparse
 import asyncio
 import json
+import logging
 import os
 import ssl
 from datetime import datetime
@@ -22,6 +23,11 @@ from aioquic.quic.events import (
 from colorama import Fore, Style, init
 
 init(autoreset=True)
+
+# aioquic logs benign "ConnectionError exception in shielded future" messages via
+# the asyncio event loop for every closed/unreachable port. Silence them so a
+# multi-port scan's output stays readable (the ScanResult already records status).
+logging.getLogger("asyncio").setLevel(logging.CRITICAL)
 
 
 class Protocol(Enum):
