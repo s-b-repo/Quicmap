@@ -1,2 +1,2 @@
-aioquic>=1.9.2
+aioquic>=1.9.3
 colorama>=0.4.6
